@@ -17,6 +17,9 @@ Opgavesæt udarbejdet af Danske Bank:
     - Match kunder med sanktionspersoner på navn, aliaser, fødselsdato og land.
     - Beregn match-procent med Levenshtein Distance og generer en rapport
 
+REPO: https://github.com/hbanhx/kontoudskrift_cobol
+
+REPO: https://github.com/hbanhx/aml_cobol
 
 ### IGANGVÆRENDE: ETL DMI vejrdata (Python, PostgreSQL, Docker)
 Dette er en extract, transform og load pipeline, som henter data fra DMI Open Data API (Frie Data), transformerer og loader vejrdata til SQL database. 
