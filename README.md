@@ -18,14 +18,19 @@ Opgavesæt udarbejdet af Danske Bank:
     - Beregn match-procent med Levenshtein Distance og generer en rapport
 
 
-### ETL DMI vejrdata (Python, PostgreSQL, Docker)
+### IGANGVÆRENDE: ETL DMI vejrdata (Python, PostgreSQL, Docker)
 Dette er en extract, transform og load pipeline, som henter data fra DMI Open Data API (Frie Data), transformerer og loader vejrdata til SQL database. 
+TODO:
+
+- Tilføj periodisk extract med start/lookback, og implementer Tenacity timeout og retry i Extract modul 
+- Tilføl data-staging layer, hvor rådata kvalitetskontrolleres (clean data)
+- Ændre load modul til bulk indlæsning af kvalitetskontrolleret data til database
 
 Danmarks Meteorologiske Institut: https://www.dmi.dk/frie-data
 
 Repo: https://github.com/hbanhx/etl_dmi
 
-### myDmi Open Data API (Python, FastAPI, PostgreSQL)
+### IGANGVÆRENDE: myDmi Open Data API (Python, FastAPI, PostgreSQL)
 myDmi er et API projekt, der udstiller det data, som bliver hentet fra DMI Open Data API i etl_dmi app. 
 
 myDmi API er udviklet i forlængelse af projektet: etl_dmi. 
@@ -34,7 +39,7 @@ DMI Open Data API -> etl_dmi: database -> myDmi API
 Repo: https://github.com/hbanhx/my_dmi
 
 
-### Sales Orders Integration (Python, FastAPI, SQL)
+### IGANGVÆRENDE: Sales Orders Integration (Python, FastAPI, SQL)
 Automatiseringsproces der henter ordredata fra en mock Amazon database, transformerer rå data, beregner enhedspriser og moms, validerer data og genererer NAV/BC salgsordrer indlæser ordrerne til:
 
         - SQL database, 
