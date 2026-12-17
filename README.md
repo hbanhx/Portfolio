@@ -20,6 +20,7 @@ Opgavesæt udarbejdet af Danske Bank:
 
 ### IGANGVÆRENDE: ETL DMI vejrdata (Python, PostgreSQL, Docker)
 Dette er en extract, transform og load pipeline, som henter data fra DMI Open Data API (Frie Data), transformerer og loader vejrdata til SQL database. 
+
 TODO:
 
 - Tilføj periodisk extract med start/lookback, og implementer Tenacity timeout og retry i Extract modul 
