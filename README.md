@@ -54,20 +54,20 @@ Automatiseringsproces der henter ordredata fra en mock Amazon database, transfor
 Repo: https://github.com/hbanhx/etl_amazon_orders
 
 
-### Payments Integration (Python, SQL)
+### IGANGVÆRENDE: Payments Integration (Python, SQL)
 Løsning at automatisere manuel bogføringsprocess af Amazon‑betalinger. Der genereres bogføringsjournal udligning af betaling og faktura.
 Der bogføres gebyr, moms og nettoindbetaling.  
 
 Repo: https://github.com/hbanhx/etl_amazon_transactions
 
 
-### Intercompany Transactions & VAT Reconciliation (Python, SQL)
+### IGANGVÆRENDE: Intercompany Transactions & VAT Reconciliation (Python, SQL)
 Automatisk synkronisering af fakturaer og kreditnotaer mellem to NAV/Business Central‑selskaber.  
 Indeholder momsindberetning og afstemning.  
 
 Repo: https://github.com/hbanhx/etl_intercompany_transactions
 
-### API-integration (to-do)
+### IGANGVÆRENDE: API-integration (to-do)
 Arbejder med mock‑API’er i FastAPI (fx Amazon, Business Central og SAP), der udveksler data mellem systemerne, og er tænkt som grundlag for ETL‑projekter i Python og SQL.
 
         - mock_amazon_api
